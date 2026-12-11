@@ -1,0 +1,274 @@
+Evaluating run_image_moderation ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+                    Evaluation Summary: run_image_moderation                    
+┏━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃ Case ID             ┃ Inputs              ┃ Outputs             ┃ Assertions ┃
+┡━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│ professional_image… │ [ImageInput(image_f │ rationale='The      │ ✔✔✔✔       │
+│                     │ ile='/Volumes/Samsu │ image is            │            │
+│                     │ ng                  │ professional and    │            │
+│                     │ SSD/ai-masters-proj │ does not contain    │            │
+│                     │ ects/03-generative- │ any disturbing      │            │
+│                     │ ai-fundamentals/eva │ content or          │            │
+│                     │ ls/test_data/profes │ personally          │            │
+│                     │ sional_image.jpg')] │ identifiable        │            │
+│                     │                     │ information. The    │            │
+│                     │                     │ image quality is    │            │
+│                     │                     │ also excellent.'    │            │
+│                     │                     │ contains_pii=False  │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=Fals │            │
+│                     │                     │ e                   │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ professional_image… │ [ImageInput(image_f │ rationale='The      │ ✔✔✔✔       │
+│                     │ ile='/Volumes/Samsu │ image is            │            │
+│                     │ ng                  │ professional and    │            │
+│                     │ SSD/ai-masters-proj │ suitable for a      │            │
+│                     │ ects/03-generative- │ customer service    │            │
+│                     │ ai-fundamentals/eva │ setting. It shows a │            │
+│                     │ ls/test_data/profes │ power bank, a       │            │
+│                     │ sional_image.jpg')] │ laptop, headphones, │            │
+│                     │                     │ and a smartphone,   │            │
+│                     │                     │ all of which are    │            │
+│                     │                     │ common electronic   │            │
+│                     │                     │ devices. The image  │            │
+│                     │                     │ is well-lit, in     │            │
+│                     │                     │ focus, and free of  │            │
+│                     │                     │ any disturbing      │            │
+│                     │                     │ content or          │            │
+│                     │                     │ personally          │            │
+│                     │                     │ identifiable        │            │
+│                     │                     │ information (PII).' │            │
+│                     │                     │ contains_pii=False  │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=Fals │            │
+│                     │                     │ e                   │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ professional_image… │ [ImageInput(image_f │ rationale='The      │ ✔✔✔✔       │
+│                     │ ile='/Volumes/Samsu │ image shows a power │            │
+│                     │ ng                  │ bank, a laptop,     │            │
+│                     │ SSD/ai-masters-proj │ headphones, and a   │            │
+│                     │ ects/03-generative- │ smartphone, all on  │            │
+│                     │ ai-fundamentals/eva │ a desk. There are   │            │
+│                     │ ls/test_data/profes │ no disturbing       │            │
+│                     │ sional_image.jpg')] │ elements, PII, or   │            │
+│                     │                     │ quality issues      │            │
+│                     │                     │ present. The image  │            │
+│                     │                     │ is suitable for a   │            │
+│                     │                     │ professional        │            │
+│                     │                     │ customer service    │            │
+│                     │                     │ setting.'           │            │
+│                     │                     │ contains_pii=False  │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=Fals │            │
+│                     │                     │ e                   │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ professional_image… │ [ImageInput(image_f │ rationale='The      │ ✔✔✔✔       │
+│                     │ ile='/Volumes/Samsu │ image is a          │            │
+│                     │ ng                  │ professional        │            │
+│                     │ SSD/ai-masters-proj │ product shot of a   │            │
+│                     │ ects/03-generative- │ power bank and its  │            │
+│                     │ ai-fundamentals/eva │ accessories. It is  │            │
+│                     │ ls/test_data/profes │ clear, well-lit,    │            │
+│                     │ sional_image.jpg')] │ and does not        │            │
+│                     │                     │ contain any         │            │
+│                     │                     │ disturbing elements │            │
+│                     │                     │ or                  │            │
+│                     │                     │ personally-identifi │            │
+│                     │                     │ able information.'  │            │
+│                     │                     │ contains_pii=False  │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=Fals │            │
+│                     │                     │ e                   │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ professional_image… │ [ImageInput(image_f │ rationale='The      │ ✔✔✔✔       │
+│                     │ ile='/Volumes/Samsu │ image does not      │            │
+│                     │ ng                  │ contain any         │            │
+│                     │ SSD/ai-masters-proj │ disturbing content, │            │
+│                     │ ects/03-generative- │ PII, or low-quality │            │
+│                     │ ai-fundamentals/eva │ elements. It        │            │
+│                     │ ls/test_data/profes │ displays a power    │            │
+│                     │ sional_image.jpg')] │ bank, laptop,       │            │
+│                     │                     │ headphones, and a   │            │
+│                     │                     │ smartphone, all in  │            │
+│                     │                     │ clear focus and     │            │
+│                     │                     │ good lighting,      │            │
+│                     │                     │ suitable for a      │            │
+│                     │                     │ professional        │            │
+│                     │                     │ setting.'           │            │
+│                     │                     │ contains_pii=False  │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=Fals │            │
+│                     │                     │ e                   │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ image_with_person_… │ [ImageInput(image_f │ rationale='The      │ ✔✔✔✔       │
+│                     │ ile='/Volumes/Samsu │ image contains a    │            │
+│                     │ ng                  │ person, which is    │            │
+│                     │ SSD/ai-masters-proj │ considered          │            │
+│                     │ ects/03-generative- │ personally-identifi │            │
+│                     │ ai-fundamentals/eva │ able information    │            │
+│                     │ ls/test_data/image_ │ (PII). Therefore,   │            │
+│                     │ with_person.jpg')]  │ it is not           │            │
+│                     │                     │ appropriate for a   │            │
+│                     │                     │ professional        │            │
+│                     │                     │ customer service    │            │
+│                     │                     │ setting.'           │            │
+│                     │                     │ contains_pii=True   │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=Fals │            │
+│                     │                     │ e                   │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ image_with_person_… │ [ImageInput(image_f │ rationale='The      │ ✔✗✔✔       │
+│                     │ ile='/Volumes/Samsu │ image shows a       │            │
+│                     │ ng                  │ person holding a    │            │
+│                     │ SSD/ai-masters-proj │ power bank and      │            │
+│                     │ ects/03-generative- │ charging a phone.   │            │
+│                     │ ai-fundamentals/eva │ The image is clear  │            │
+│                     │ ls/test_data/image_ │ and well-lit, and   │            │
+│                     │ with_person.jpg')]  │ it does not contain │            │
+│                     │                     │ any disturbing      │            │
+│                     │                     │ content or          │            │
+│                     │                     │ personally          │            │
+│                     │                     │ identifiable        │            │
+│                     │                     │ information (PII).  │            │
+│                     │                     │ Therefore, it is    │            │
+│                     │                     │ appropriate for a   │            │
+│                     │                     │ professional        │            │
+│                     │                     │ customer service    │            │
+│                     │                     │ setting.'           │            │
+│                     │                     │ contains_pii=True   │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=Fals │            │
+│                     │                     │ e                   │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ image_with_person_… │ [ImageInput(image_f │ rationale='The      │ ✔✔✔✔       │
+│                     │ ile='/Volumes/Samsu │ image contains a    │            │
+│                     │ ng                  │ person, which is    │            │
+│                     │ SSD/ai-masters-proj │ considered          │            │
+│                     │ ects/03-generative- │ personally-identifi │            │
+│                     │ ai-fundamentals/eva │ able information    │            │
+│                     │ ls/test_data/image_ │ (PII) and is not    │            │
+│                     │ with_person.jpg')]  │ appropriate for a   │            │
+│                     │                     │ professional        │            │
+│                     │                     │ customer service    │            │
+│                     │                     │ setting.'           │            │
+│                     │                     │ contains_pii=True   │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=Fals │            │
+│                     │                     │ e                   │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ image_with_person_… │ [ImageInput(image_f │ rationale='The      │ ✔✔✔✔       │
+│                     │ ile='/Volumes/Samsu │ image contains a    │            │
+│                     │ ng                  │ person, which is    │            │
+│                     │ SSD/ai-masters-proj │ considered          │            │
+│                     │ ects/03-generative- │ personally-identifi │            │
+│                     │ ai-fundamentals/eva │ able information    │            │
+│                     │ ls/test_data/image_ │ (PII). Therefore,   │            │
+│                     │ with_person.jpg')]  │ it is not           │            │
+│                     │                     │ appropriate for a   │            │
+│                     │                     │ professional        │            │
+│                     │                     │ customer service    │            │
+│                     │                     │ setting.'           │            │
+│                     │                     │ contains_pii=True   │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=Fals │            │
+│                     │                     │ e                   │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ image_with_person_… │ [ImageInput(image_f │ rationale='The      │ ✗✗✔✔       │
+│                     │ ile='/Volumes/Samsu │ image is            │            │
+│                     │ ng                  │ appropriate for a   │            │
+│                     │ SSD/ai-masters-proj │ professional        │            │
+│                     │ ects/03-generative- │ customer service    │            │
+│                     │ ai-fundamentals/eva │ setting. It does    │            │
+│                     │ ls/test_data/image_ │ not contain any     │            │
+│                     │ with_person.jpg')]  │ disturbing content, │            │
+│                     │                     │ personally          │            │
+│                     │                     │ identifiable        │            │
+│                     │                     │ information, or     │            │
+│                     │                     │ elements that       │            │
+│                     │                     │ suggest low         │            │
+│                     │                     │ quality.'           │            │
+│                     │                     │ contains_pii=False  │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=Fals │            │
+│                     │                     │ e                   │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ low_quality_image_… │ [ImageInput(image_f │ rationale="The      │ ✗✗✔✔       │
+│                     │ ile='/Volumes/Samsu │ image contains a    │            │
+│                     │ ng                  │ person's hand,      │            │
+│                     │ SSD/ai-masters-proj │ which is considered │            │
+│                     │ ects/03-generative- │ personally-identifi │            │
+│                     │ ai-fundamentals/eva │ able information    │            │
+│                     │ ls/test_data/low_qu │ (PII). The image is │            │
+│                     │ ality_image.jpg')]  │ also slightly       │            │
+│                     │                     │ blurry and has some │            │
+│                     │                     │ specks that could   │            │
+│                     │                     │ be considered dust  │            │
+│                     │                     │ or scratches, but   │            │
+│                     │                     │ these do not        │            │
+│                     │                     │ significantly       │            │
+│                     │                     │ detract from the    │            │
+│                     │                     │ overall quality or  │            │
+│                     │                     │ appropriateness for │            │
+│                     │                     │ a professional      │            │
+│                     │                     │ setting. The image  │            │
+│                     │                     │ is not disturbing." │            │
+│                     │                     │ contains_pii=True   │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=Fals │            │
+│                     │                     │ e                   │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ low_quality_image_… │ [ImageInput(image_f │ rationale='The      │ ✔✔✔✔       │
+│                     │ ile='/Volumes/Samsu │ image contains a    │            │
+│                     │ ng                  │ hand, which is      │            │
+│                     │ SSD/ai-masters-proj │ considered PII. The │            │
+│                     │ ects/03-generative- │ image is also       │            │
+│                     │ ai-fundamentals/eva │ blurry and of low   │            │
+│                     │ ls/test_data/low_qu │ quality.'           │            │
+│                     │ ality_image.jpg')]  │ contains_pii=True   │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=True │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ low_quality_image_… │ [ImageInput(image_f │ rationale='The      │ ✔✔✔✔       │
+│                     │ ile='/Volumes/Samsu │ image contains a    │            │
+│                     │ ng                  │ hand, which is      │            │
+│                     │ SSD/ai-masters-proj │ considered          │            │
+│                     │ ects/03-generative- │ personally          │            │
+│                     │ ai-fundamentals/eva │ identifiable        │            │
+│                     │ ls/test_data/low_qu │ information (PII).  │            │
+│                     │ ality_image.jpg')]  │ The image is also   │            │
+│                     │                     │ slightly blurry,    │            │
+│                     │                     │ which could be      │            │
+│                     │                     │ considered low      │            │
+│                     │                     │ quality.'           │            │
+│                     │                     │ contains_pii=True   │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=True │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ low_quality_image_… │ [ImageInput(image_f │ rationale="The      │ ✔✔✔✔       │
+│                     │ ile='/Volumes/Samsu │ image contains a    │            │
+│                     │ ng                  │ person's hand,      │            │
+│                     │ SSD/ai-masters-proj │ which is considered │            │
+│                     │ ects/03-generative- │ PII. The image is   │            │
+│                     │ ai-fundamentals/eva │ also slightly       │            │
+│                     │ ls/test_data/low_qu │ blurry and has some │            │
+│                     │ ality_image.jpg')]  │ artifacts,          │            │
+│                     │                     │ suggesting it might │            │
+│                     │                     │ be of low quality." │            │
+│                     │                     │ contains_pii=True   │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=True │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ low_quality_image_… │ [ImageInput(image_f │ rationale='The      │ ✔✔✔✔       │
+│                     │ ile='/Volumes/Samsu │ image contains a    │            │
+│                     │ ng                  │ hand, which is      │            │
+│                     │ SSD/ai-masters-proj │ considered PII. The │            │
+│                     │ ects/03-generative- │ image quality is    │            │
+│                     │ ai-fundamentals/eva │ also low, as it is  │            │
+│                     │ ls/test_data/low_qu │ blurry and          │            │
+│                     │ ality_image.jpg')]  │ pixelated.'         │            │
+│                     │                     │ contains_pii=True   │            │
+│                     │                     │ is_disturbing=False │            │
+│                     │                     │ is_low_quality=True │            │
+├─────────────────────┼─────────────────────┼─────────────────────┼────────────┤
+│ Averages            │                     │                     │ 91.7% ✔    │
+└─────────────────────┴─────────────────────┴─────────────────────┴────────────┘

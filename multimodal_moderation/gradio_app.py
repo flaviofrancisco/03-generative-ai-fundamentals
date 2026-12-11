@@ -190,8 +190,8 @@ def check_content_safety(*, text: str | None = None, media: str | None = None) -
     config = MODERATION_CONFIG[content_type]
     for flag in config["unsafe_flags"]:
         if result[flag]:
-            # Content is unsafe - return False with feedback
-            return False, f"Content flagged: {feedback}", mime_type
+            # Content is unsafe - return False with feedback (the caller adds the "Content flagged" label)
+            return False, feedback, mime_type
 
     # Content is safe - return True with feedback
     return True, feedback, mime_type

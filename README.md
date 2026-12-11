@@ -34,7 +34,7 @@ Customer agent (Gemini) ──► reply shown in chat
 
 [evidence/EVIDENCE.md](evidence/EVIDENCE.md) contains:
 
-1. **Unit test output**: the rubric's four test files, unmodified. All 36 of their tests pass, and the full suite (50 tests) passes as well.
+1. **Unit test output**: all 45 tests run by `uv run pytest tests/ -vv --ignore=tests/test_env_setup.py` pass, with the test files unmodified. `tests/test_env_setup.py` (5 more tests) is excluded because it checks your credentials and calls the Gemini API for real.
 2. **Eval runs** on `gemini-2.5-flash-lite` with 5 repeats per case:
    - Text moderation: **95.0%** average
    - Image moderation: **91.7%** average
@@ -58,7 +58,7 @@ uv sync                     # or: python -m venv .venv && .venv/bin/pip install 
 cp env.example .env         # then set GEMINI_API_KEY, USER_API_KEY (any non-empty value), DEFAULT_GOOGLE_MODEL
 
 # 3. Unit tests (no API calls; they use Pydantic AI's TestModel)
-pytest -v
+uv run pytest tests/ -vv --ignore=tests/test_env_setup.py
 
 # 4. Evals (real API calls; EVAL_NUM_REPEATS in .env controls the number of repeats)
 python evals/text/test_cases.py
